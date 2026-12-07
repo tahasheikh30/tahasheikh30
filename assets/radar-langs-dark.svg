@@ -7,23 +7,23 @@
 <line x1="220.0" y1="230.0" x2="220.0" y2="90.0" stroke="#30363d" stroke-width="1" opacity="0.5"/>
 <text x="220.0" y="64.0" text-anchor="middle" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">Python (100)</text>
 <line x1="220.0" y1="230.0" x2="329.5" y2="142.7" stroke="#30363d" stroke-width="1" opacity="0.5"/>
-<text x="349.8" y="126.5" text-anchor="start" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">JavaScript (90)</text>
+<text x="349.8" y="126.5" text-anchor="start" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">JavaScript (86)</text>
 <line x1="220.0" y1="230.0" x2="356.5" y2="261.2" stroke="#30363d" stroke-width="1" opacity="0.5"/>
-<text x="381.8" y="266.9" text-anchor="start" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">TypeScript (72)</text>
+<text x="381.8" y="266.9" text-anchor="start" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">TypeScript (69)</text>
 <line x1="220.0" y1="230.0" x2="280.7" y2="356.1" stroke="#30363d" stroke-width="1" opacity="0.5"/>
-<text x="292.0" y="379.6" text-anchor="start" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">CSS (46)</text>
+<text x="292.0" y="379.6" text-anchor="start" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">CSS (44)</text>
 <line x1="220.0" y1="230.0" x2="159.3" y2="356.1" stroke="#30363d" stroke-width="1" opacity="0.5"/>
-<text x="148.0" y="379.6" text-anchor="end" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">HTML (33)</text>
+<text x="148.0" y="379.6" text-anchor="end" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">HTML (32)</text>
 <line x1="220.0" y1="230.0" x2="83.5" y2="261.2" stroke="#30363d" stroke-width="1" opacity="0.5"/>
-<text x="58.2" y="266.9" text-anchor="end" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">PLpgSQL (16)</text>
+<text x="58.2" y="266.9" text-anchor="end" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">PLpgSQL (15)</text>
 <line x1="220.0" y1="230.0" x2="110.5" y2="142.7" stroke="#30363d" stroke-width="1" opacity="0.5"/>
 <text x="90.2" y="126.5" text-anchor="end" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">Mako (3)</text>
-<polygon points="220.0,90.0 318.3,151.6 317.6,252.3 247.7,287.5 199.8,272.0 198.4,234.9 216.6,227.3" fill="#39D353" fill-opacity="0.30" stroke="#39D353" stroke-width="2"/>
+<polygon points="220.0,90.0 314.6,154.6 314.5,251.6 246.7,285.5 200.6,270.4 199.3,234.7 216.7,227.4" fill="#39D353" fill-opacity="0.30" stroke="#39D353" stroke-width="2"/>
 <circle cx="220.0" cy="90.0" r="3.5" fill="#39D353"/>
-<circle cx="318.3" cy="151.6" r="3.5" fill="#39D353"/>
-<circle cx="317.6" cy="252.3" r="3.5" fill="#39D353"/>
-<circle cx="247.7" cy="287.5" r="3.5" fill="#39D353"/>
-<circle cx="199.8" cy="272.0" r="3.5" fill="#39D353"/>
-<circle cx="198.4" cy="234.9" r="3.5" fill="#39D353"/>
-<circle cx="216.6" cy="227.3" r="3.5" fill="#39D353"/>
+<circle cx="314.6" cy="154.6" r="3.5" fill="#39D353"/>
+<circle cx="314.5" cy="251.6" r="3.5" fill="#39D353"/>
+<circle cx="246.7" cy="285.5" r="3.5" fill="#39D353"/>
+<circle cx="200.6" cy="270.4" r="3.5" fill="#39D353"/>
+<circle cx="199.3" cy="234.7" r="3.5" fill="#39D353"/>
+<circle cx="216.7" cy="227.4" r="3.5" fill="#39D353"/>
 </svg>
