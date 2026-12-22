@@ -18,12 +18,12 @@
 <text x="58.2" y="266.9" text-anchor="end" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">PLpgSQL (13)</text>
 <line x1="220.0" y1="230.0" x2="110.5" y2="142.7" stroke="#30363d" stroke-width="1" opacity="0.5"/>
 <text x="90.2" y="126.5" text-anchor="end" dominant-baseline="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#c9d1d9">Mako (3)</text>
-<polygon points="220.0,90.0 303.5,163.4 317.7,252.3 245.5,283.0 202.9,265.4 201.8,234.1 217.2,227.7" fill="#39D353" fill-opacity="0.30" stroke="#39D353" stroke-width="2"/>
+<polygon points="220.0,90.0 303.0,163.8 318.0,252.4 245.6,283.2 203.1,265.2 202.0,234.1 217.2,227.7" fill="#39D353" fill-opacity="0.30" stroke="#39D353" stroke-width="2"/>
 <circle cx="220.0" cy="90.0" r="3.5" fill="#39D353"/>
-<circle cx="303.5" cy="163.4" r="3.5" fill="#39D353"/>
-<circle cx="317.7" cy="252.3" r="3.5" fill="#39D353"/>
-<circle cx="245.5" cy="283.0" r="3.5" fill="#39D353"/>
-<circle cx="202.9" cy="265.4" r="3.5" fill="#39D353"/>
-<circle cx="201.8" cy="234.1" r="3.5" fill="#39D353"/>
+<circle cx="303.0" cy="163.8" r="3.5" fill="#39D353"/>
+<circle cx="318.0" cy="252.4" r="3.5" fill="#39D353"/>
+<circle cx="245.6" cy="283.2" r="3.5" fill="#39D353"/>
+<circle cx="203.1" cy="265.2" r="3.5" fill="#39D353"/>
+<circle cx="202.0" cy="234.1" r="3.5" fill="#39D353"/>
 <circle cx="217.2" cy="227.7" r="3.5" fill="#39D353"/>
 </svg>
